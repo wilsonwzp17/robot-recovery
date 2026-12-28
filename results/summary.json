@@ -1,0 +1,358 @@
+{
+  "validation": {
+    "cabinet": {
+      "fit_episodes": 256,
+      "validation_episodes": 64,
+      "value_frames": 10336,
+      "value_mse": {
+        "ensemble": 0.15199144,
+        "baseline": 0.37404278
+      },
+      "before_td": 5,
+      "elapsed_time_wins_at": [
+        200,
+        220,
+        240,
+        260,
+        280,
+        300
+      ],
+      "branch_step_5": {
+        "step": 5,
+        "n_windows": 768,
+        "model": 0.32901575524980825,
+        "persistence": 0.44070200211717747
+      }
+    },
+    "rack": {
+      "fit_episodes": 256,
+      "validation_episodes": 64,
+      "value_frames": 14812,
+      "value_mse": {
+        "ensemble": 0.23664432,
+        "baseline": 0.32304841
+      },
+      "before_td": 4,
+      "elapsed_time_wins_at": [
+        0,
+        20,
+        180,
+        200,
+        220,
+        240,
+        260,
+        280,
+        300
+      ],
+      "branch_step_5": {
+        "step": 5,
+        "n_windows": 766,
+        "model": 0.2816321698136569,
+        "persistence": 0.3749590998189645
+      }
+    }
+  },
+  "pilot": {
+    "cabinet": {
+      "starts": 160,
+      "completions": {
+        "B": 125,
+        "F": 124,
+        "G": 124,
+        "M": 124,
+        "R": 124
+      },
+      "with_correction": 44,
+      "immediate_repeats": 34,
+      "F_minus_B": {
+        "both": 122,
+        "gain": 2,
+        "loss": 3,
+        "neither": 33,
+        "difference_points": -0.625
+      },
+      "G_minus_F": {
+        "both": 124,
+        "gain": 0,
+        "loss": 0,
+        "neither": 36,
+        "difference_points": 0
+      }
+    },
+    "rack": {
+      "starts": 160,
+      "completions": {
+        "B": 91,
+        "F": 87,
+        "G": 87,
+        "M": 87,
+        "R": 88
+      },
+      "with_correction": 132,
+      "immediate_repeats": 65,
+      "F_minus_B": {
+        "both": 69,
+        "gain": 18,
+        "loss": 22,
+        "neither": 51,
+        "difference_points": -2.5
+      },
+      "G_minus_F": {
+        "both": 86,
+        "gain": 1,
+        "loss": 1,
+        "neither": 72,
+        "difference_points": 0
+      }
+    }
+  },
+  "first_correction": {
+    "cabinet": {
+      "starts": 32,
+      "futures_per_condition": 256,
+      "completions": {
+        "AB": 86,
+        "CB": 106,
+        "AF": 42,
+        "CF": 50
+      },
+      "effects": {
+        "stop_after_taking": {
+          "difference_points": 21.875,
+          "pilot_95_points": [
+            10.15625,
+            34.375
+          ],
+          "enumerated_95_points": [
+            10.15625,
+            33.984375
+          ],
+          "higher": 16,
+          "same": 14,
+          "lower": 2
+        },
+        "stop_after_skipping": {
+          "difference_points": 17.1875,
+          "pilot_95_points": [
+            5.46875,
+            28.90625
+          ],
+          "enumerated_95_points": [
+            5.46875,
+            29.296875
+          ],
+          "higher": 16,
+          "same": 12,
+          "lower": 4
+        },
+        "take_then_stop": {
+          "difference_points": 7.8125,
+          "pilot_95_points": [
+            -3.90625,
+            20.3125
+          ],
+          "enumerated_95_points": [
+            -3.90625,
+            20.3125
+          ],
+          "higher": 11,
+          "same": 13,
+          "lower": 8
+        },
+        "take_then_continue": {
+          "difference_points": 3.125,
+          "pilot_95_points": [
+            -0.78125,
+            7.421875
+          ],
+          "enumerated_95_points": [
+            -0.78125,
+            7.421875
+          ],
+          "higher": 7,
+          "same": 22,
+          "lower": 3
+        }
+      },
+      "original_ties_post_hoc": {
+        "both_failed": {
+          "starts": 23,
+          "more": 11,
+          "same": 10,
+          "fewer": 2
+        },
+        "both_succeeded": {
+          "starts": 4,
+          "more": 2,
+          "same": 2,
+          "fewer": 0
+        }
+      }
+    },
+    "rack": {
+      "starts": 32,
+      "futures_per_condition": 256,
+      "completions": {
+        "AB": 107,
+        "CB": 121,
+        "AF": 89,
+        "CF": 107
+      },
+      "effects": {
+        "stop_after_taking": {
+          "difference_points": 5.46875,
+          "pilot_95_points": [
+            -6.25,
+            17.578125
+          ],
+          "enumerated_95_points": [
+            -6.640625,
+            17.578125
+          ],
+          "higher": 9,
+          "same": 16,
+          "lower": 7
+        },
+        "stop_after_skipping": {
+          "difference_points": 7.03125,
+          "pilot_95_points": [
+            -5.078125,
+            19.53125
+          ],
+          "enumerated_95_points": [
+            -5.078125,
+            19.53125
+          ],
+          "higher": 9,
+          "same": 14,
+          "lower": 9
+        },
+        "take_then_stop": {
+          "difference_points": 5.46875,
+          "pilot_95_points": [
+            -9.375,
+            19.53125
+          ],
+          "enumerated_95_points": [
+            -9.375,
+            19.53125
+          ],
+          "higher": 12,
+          "same": 15,
+          "lower": 5
+        },
+        "take_then_continue": {
+          "difference_points": 7.03125,
+          "pilot_95_points": [
+            -0.78125,
+            15.234375
+          ],
+          "enumerated_95_points": [
+            -0.78125,
+            15.625
+          ],
+          "higher": 10,
+          "same": 16,
+          "lower": 6
+        }
+      },
+      "original_ties_post_hoc": {
+        "both_failed": {
+          "starts": 17,
+          "more": 4,
+          "same": 9,
+          "fewer": 4
+        },
+        "both_succeeded": {
+          "starts": 10,
+          "more": 3,
+          "same": 5,
+          "fewer": 2
+        }
+      }
+    }
+  },
+  "skip_audit": {
+    "disruptions": {
+      "starts": 25,
+      "with_a_flip": 17,
+      "skips": 980,
+      "flips": 32,
+      "equal_start_percent": 5.4313426,
+      "first_flips": 11,
+      "late_flips": 0,
+      "retested_starts": 17,
+      "retest_pairs": 136,
+      "retest_skip_wins": 83,
+      "retest_keep_wins": 34
+    },
+    "rescues": {
+      "starts": 20,
+      "with_a_flip": 12,
+      "skips": 125,
+      "flips": 77,
+      "equal_start_percent": 35.98319328,
+      "first_flips": 8,
+      "late_flips": 0,
+      "retested_starts": 12,
+      "retest_pairs": 96,
+      "retest_skip_wins": 39,
+      "retest_keep_wins": 63
+    }
+  },
+  "repeat": {
+    "cabinet": {
+      "starts": 100,
+      "flips": {
+        "B": 16,
+        "F": 11
+      }
+    },
+    "rack": {
+      "starts": 100,
+      "flips": {
+        "B": 24,
+        "F": 29
+      }
+    }
+  },
+  "pilot_equal_task": {
+    "F_minus_B": {
+      "difference_points": -1.5625,
+      "conservative_95_points": [
+        -11.23087026,
+        8.22287365
+      ]
+    },
+    "G_minus_F": {
+      "difference_points": 0,
+      "conservative_95_points": [
+        -3.75898366,
+        3.75898366
+      ]
+    }
+  },
+  "late": {
+    "starts": 25,
+    "decisions": 32,
+    "prefix_still_ahead": 31,
+    "change_first_veto": -1,
+    "change_later_vetoes": 1,
+    "changed_starts": [
+      {
+        "task": "rack",
+        "start": 22,
+        "F": 1,
+        "first_veto_only": 0,
+        "G": 0
+      },
+      {
+        "task": "rack",
+        "start": 147,
+        "F": 0,
+        "first_veto_only": 0,
+        "G": 1
+      }
+    ]
+  }
+}

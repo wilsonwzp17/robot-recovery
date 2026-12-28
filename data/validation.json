@@ -1,0 +1,304 @@
+{
+  "cabinet": {
+    "fit": {
+      "success": 195,
+      "n": 256
+    },
+    "validation": {
+      "success": 46,
+      "n": 64
+    },
+    "selected_epochs": [
+      3,
+      2,
+      2,
+      1,
+      2
+    ],
+    "value_by_time": [
+      {
+        "start": 0,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.19115457418792306,
+        "baseline": 0.2387196781828031
+      },
+      {
+        "start": 20,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.18355361344928087,
+        "baseline": 0.31616826827345
+      },
+      {
+        "start": 40,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.1832126198998831,
+        "baseline": 0.4187437526054493
+      },
+      {
+        "start": 60,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.17296406919591228,
+        "baseline": 0.5545194809952636
+      },
+      {
+        "start": 80,
+        "n_frames": 996,
+        "n_episodes": 62,
+        "ensemble": 0.2039666161023978,
+        "baseline": 0.7175870536724419
+      },
+      {
+        "start": 100,
+        "n_frames": 658,
+        "n_episodes": 39,
+        "ensemble": 0.201843859632165,
+        "baseline": 0.7178092346348239
+      },
+      {
+        "start": 120,
+        "n_frames": 525,
+        "n_episodes": 27,
+        "ensemble": 0.16473026294407475,
+        "baseline": 0.6222645995715322
+      },
+      {
+        "start": 140,
+        "n_frames": 444,
+        "n_episodes": 26,
+        "ensemble": 0.09890398350002143,
+        "baseline": 0.4872014334184805
+      },
+      {
+        "start": 160,
+        "n_frames": 398,
+        "n_episodes": 20,
+        "ensemble": 0.046575517924141774,
+        "baseline": 0.27704577809172287
+      },
+      {
+        "start": 180,
+        "n_frames": 377,
+        "n_episodes": 19,
+        "ensemble": 0.016885509253987324,
+        "baseline": 0.16162362416284934
+      },
+      {
+        "start": 200,
+        "n_frames": 360,
+        "n_episodes": 18,
+        "ensemble": 0.05279187925256622,
+        "baseline": 0.006969645000961601
+      },
+      {
+        "start": 220,
+        "n_frames": 360,
+        "n_episodes": 18,
+        "ensemble": 0.08955733253754031,
+        "baseline": 0.006773870159324303
+      },
+      {
+        "start": 240,
+        "n_frames": 360,
+        "n_episodes": 18,
+        "ensemble": 0.08466890608667817,
+        "baseline": 0.005841558649499429
+      },
+      {
+        "start": 260,
+        "n_frames": 360,
+        "n_episodes": 18,
+        "ensemble": 0.11557472431126964,
+        "baseline": 0.004529111776988728
+      },
+      {
+        "start": 280,
+        "n_frames": 360,
+        "n_episodes": 18,
+        "ensemble": 0.05355018845077591,
+        "baseline": 0.0004268569413186998
+      },
+      {
+        "start": 300,
+        "n_frames": 18,
+        "n_episodes": 18,
+        "ensemble": 0.08754066254168934,
+        "baseline": 0.0
+      }
+    ],
+    "branch_dynamics": [
+      {
+        "step": 1,
+        "n_windows": 768,
+        "model": 0.16210194640249634,
+        "persistence": 0.15986795482119
+      },
+      {
+        "step": 5,
+        "n_windows": 768,
+        "model": 0.32901575524980825,
+        "persistence": 0.44070200211717747
+      },
+      {
+        "step": 10,
+        "n_windows": 761,
+        "model": 0.4257791513447379,
+        "persistence": 0.6929171789001854
+      }
+    ]
+  },
+  "rack": {
+    "fit": {
+      "success": 153,
+      "n": 256
+    },
+    "validation": {
+      "success": 30,
+      "n": 64
+    },
+    "selected_epochs": [
+      20,
+      1,
+      1,
+      1,
+      2
+    ],
+    "value_by_time": [
+      {
+        "start": 0,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.1674442887815256,
+        "baseline": 0.15290608219009927
+      },
+      {
+        "start": 20,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.20660709488748163,
+        "baseline": 0.20251389237171047
+      },
+      {
+        "start": 40,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.23449831330276263,
+        "baseline": 0.268216123362268
+      },
+      {
+        "start": 60,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.19711838773387572,
+        "baseline": 0.3552343396740357
+      },
+      {
+        "start": 80,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.2381040286896289,
+        "baseline": 0.47048415472475813
+      },
+      {
+        "start": 100,
+        "n_frames": 1280,
+        "n_episodes": 64,
+        "ensemble": 0.3027405892403846,
+        "baseline": 0.61879664601473
+      },
+      {
+        "start": 120,
+        "n_frames": 1194,
+        "n_episodes": 64,
+        "ensemble": 0.34312700239844773,
+        "baseline": 0.7414339088983678
+      },
+      {
+        "start": 140,
+        "n_frames": 933,
+        "n_episodes": 52,
+        "ensemble": 0.41838598200880417,
+        "baseline": 0.6428914664682399
+      },
+      {
+        "start": 160,
+        "n_frames": 819,
+        "n_episodes": 43,
+        "ensemble": 0.41003643006976226,
+        "baseline": 0.48645022270669386
+      },
+      {
+        "start": 180,
+        "n_frames": 713,
+        "n_episodes": 37,
+        "ensemble": 0.27605802970716176,
+        "baseline": 0.16378792216813406
+      },
+      {
+        "start": 200,
+        "n_frames": 700,
+        "n_episodes": 35,
+        "ensemble": 0.24495342903244047,
+        "baseline": 0.09468103853057004
+      },
+      {
+        "start": 220,
+        "n_frames": 699,
+        "n_episodes": 35,
+        "ensemble": 0.1848280363865944,
+        "baseline": 0.09520199945089251
+      },
+      {
+        "start": 240,
+        "n_frames": 680,
+        "n_episodes": 34,
+        "ensemble": 0.0779730027558978,
+        "baseline": 0.00438941533284895
+      },
+      {
+        "start": 260,
+        "n_frames": 680,
+        "n_episodes": 34,
+        "ensemble": 0.07365421319802128,
+        "baseline": 0.002468322007508009
+      },
+      {
+        "start": 280,
+        "n_frames": 680,
+        "n_episodes": 34,
+        "ensemble": 0.06357248644273425,
+        "baseline": 0.0
+      },
+      {
+        "start": 300,
+        "n_frames": 34,
+        "n_episodes": 34,
+        "ensemble": 0.05719090274672462,
+        "baseline": 0.0
+      }
+    ],
+    "branch_dynamics": [
+      {
+        "step": 1,
+        "n_windows": 768,
+        "model": 0.12938810124372443,
+        "persistence": 0.13118834489190098
+      },
+      {
+        "step": 5,
+        "n_windows": 766,
+        "model": 0.2816321698136569,
+        "persistence": 0.3749590998189645
+      },
+      {
+        "step": 10,
+        "n_windows": 764,
+        "model": 0.3727576393848626,
+        "persistence": 0.5990514518663833
+      }
+    ]
+  }
+}
