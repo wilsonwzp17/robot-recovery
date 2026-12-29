@@ -41,6 +41,8 @@ class Figures(unittest.TestCase):
                     heights = [self.data.height[start, future, cell, zero+i]["height_cm"]
                                for i in range(last+1)]
                     self.assertEqual(list(line.get_ydata()), heights)
+                    self.assertLessEqual(ax.get_ylim()[0], min(heights))
+                    self.assertGreaterEqual(ax.get_ylim()[1], max(heights))
                     if row[cell]:
                         goals.append((last, heights[-1]))
             marks = [tuple(point) for artist in ax.collections for point in artist.get_offsets()]

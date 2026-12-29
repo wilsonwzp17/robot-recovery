@@ -62,12 +62,12 @@ def series(s, start, row, cell):
 
 def trajectories(s):
     """Show every trajectory. The last point is the true endpoint in each run."""
-    fig, axes = plt.subplots(1, 2, figsize=(WIDTH, 2.59), sharex=True, sharey=True)
-    fig.subplots_adjust(left=.085, right=.976, top=.768, bottom=.213, wspace=.125)
+    fig, axes = plt.subplots(1, 2, figsize=(WIDTH, 2.83), sharex=True, sharey=True)
+    fig.subplots_adjust(left=.089, right=.976, top=.774, bottom=.205, wspace=.125)
     for ax, letter, start in zip(axes, "ab", (105, 39)):
         rows = sorted(s.first["rack", start], key=lambda row: row["future"])
         panel(ax, letter, f"Rack {start}")
-        ax.set(xlim=(-2, 260), ylim=(-2, 34), xticks=range(0, 251, 50), yticks=(0, 10, 20, 30))
+        ax.set(xlim=(-2, 260), ylim=(-11, 33), xticks=range(0, 251, 50), yticks=(-10, 0, 10, 20, 30))
         ax.grid(axis="y", color=GRID, lw=.52)
         for cell in ("CB", "CF"):
             placed = sum(r[cell] for r in rows)
@@ -83,7 +83,7 @@ def trajectories(s):
                     ls=STYLES[cell], transform=ax.transAxes, clip_on=False)
             ax.text(left + .006, 1.05, f"{placed}/{len(rows)}", fontsize=8.6, va="baseline",
                     transform=ax.transAxes)
-    axes[0].set_ylabel("Bottle height change (cm)")
+    axes[0].set_ylabel("Center height change (cm)")
     fig.text(.53, .027, "Simulation steps after the first correction", ha="center", va="bottom", size=9)
     handles = [Line2D([], [], color=COLORS[c], ls=STYLES[c], lw=1.55) for c in ("CB", "CF")]
     handles.append(Line2D([], [], color=INK, ls="", marker="o", markersize=4.0))

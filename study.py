@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 TASKS = ("cabinet", "rack")
 ARMS = ("AB", "CB", "AF", "CF")
 FILES = ("starts", "first", "skips", "retests", "repeats", "late", "height")
-FLOATS = {"height_cm", "first_five", "all_ten", "with_nominal_tail"}
+FLOATS = {"height_cm", "base_change_cm", "axis_z_change", "first_five", "all_ten", "with_nominal_tail"}
 CONTRASTS = {
     "stop_after_taking": ("CB", "CF"),
     "stop_after_skipping": ("AB", "AF"),
@@ -197,7 +197,13 @@ class Study:
                     require(self.height[(*key, handoff)]["height_cm"] == 0, f"Bad origin at {key}")
                     expected.update((*key, t) for t in range(handoff, row["end_" + finish] + 1))
         require(set(self.height) == expected, "Bottle trace incomplete or extends past endpoint")
-        require(all(math.isfinite(r["height_cm"]) for r in self.height.values()), "Invalid height")
+        for key, row in self.height.items():
+            # 7.9 cm from the body origin along the rotating bottle axis.
+            delta = row["base_change_cm"] + 7.9 * row["axis_z_change"]
+            require(math.isfinite(delta) and abs(row["axis_z_change"]) <= 2, f"Geometry at {key}")
+            # The three columns are rounded to 8, 9 and 5 decimals, respectively.
+            require(math.isclose(delta, row["height_cm"], rel_tol=0, abs_tol=5.02e-6),
+                    f"Bottle center height at {key}")
 
     def first_counts(self):
         """Eight matched continuations of a history are one paired observation."""

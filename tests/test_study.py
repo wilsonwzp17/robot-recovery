@@ -124,6 +124,16 @@ class DiagnosticStudy(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "second correction"):
             replace(self.s, first=rows).validate()
 
+    def test_body_origin_cannot_substitute_for_the_center(self):
+        example = [(k, r) for k, r in self.s.height.items() if k[:3] == (39, 8, "CB")]
+        self.assertEqual(round(max(r["height_cm"] for _, r in example), 2), 20.08)
+        self.assertEqual(round(max(r["base_change_cm"] for _, r in example), 2), 23.88)
+        k, sample = max(example, key=lambda pair: abs(pair[1]["axis_z_change"]))
+        changed = dict(self.s.height)
+        changed[k] = dict(sample, height_cm=sample["base_change_cm"])
+        with self.assertRaisesRegex(ValueError, "Bottle center height"):
+            replace(self.s, height=changed).validate()
+
     def test_cannot_drop_a_failed_skip_or_extend_a_trace(self):
         skips = deepcopy(self.s.skips)
         skips["rack", 36].pop()

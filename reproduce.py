@@ -1,4 +1,4 @@
-"""Recompute the diagnostic results from the compact tables, using only Python."""
+"""Recount both studies from the compact tables, using only Python."""
 import argparse
 from collections import Counter, defaultdict
 import csv
@@ -6,6 +6,8 @@ from functools import lru_cache
 import io
 import json
 import math
+
+import timing_check
 from statistics import mean
 
 from study import ARMS, CONTRASTS, ROOT, TASKS, Study, check_hashes, require, table
@@ -228,8 +230,12 @@ def files(report, rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="regenerate the two results files")
+    parser.add_argument("--write", action="store_true", help="regenerate the two pilot results files")
     args = parser.parse_args()
+    print("Prospective timing study")
+    _, timing, returns = timing_check.recount()
+    timing_check.display(timing, returns)
+    print("\nDiagnostic pilot")
     check_hashes()
     report, counts = summarize(Study.load())
     for filename, text in files(report, counts).items():

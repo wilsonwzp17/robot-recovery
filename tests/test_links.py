@@ -7,14 +7,18 @@ import unittest
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-FIGURES = ("figure-1-rack-bottle-height", "figure-2-handoff-effect-on-success")
+FIGURES = ("figure-1-rack-bottle-height", "figure-2-handoff-effect-on-success",
+           "figure-3-recovery-schedules", "figure-4-paired-policy-effects")
 
 
 class LinksAndFigures(unittest.TestCase):
-    def test_readme_embeds_both_figures_in_order(self):
+    def test_figures_are_reachable_in_order(self):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertEqual(re.findall(r"!\[[^\]]+\]\(([^)]+)\)", text),
-                         [f"figures/{stem}.png" for stem in FIGURES])
+                         [f"figures/{stem}.png" for stem in FIGURES[:3]])
+        timing = (ROOT / "TIMING.md").read_text(encoding="utf-8")
+        self.assertIn(f"](figures/{FIGURES[3]}.png)", timing)
+        text += timing
         for stem in FIGURES:
             self.assertIn(f"](figures/{stem}.pdf)", text)
 
