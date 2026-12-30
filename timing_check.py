@@ -220,6 +220,13 @@ def rerun(stats):
     print("Frozen analysis matches, including paired and layout resampling.")
 
 
+def signed_points(value):
+    """Round ties away from zero for agreement with the printed tables."""
+    from decimal import Decimal, ROUND_HALF_UP
+    points = Decimal(str(round(value, 12))).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return format(points, "+.2f")
+
+
 def display(results, returns):
     for q, name in TASK.items():
         table = results["contrasts"][str(q)]["all"]
@@ -227,7 +234,7 @@ def display(results, returns):
         print(f"{name.capitalize()} | {N[q]} starts | {counts}")
         for comp in ("S-F", "S-B", "P-F", "S-P"):
             c = table["contrasts"][comp]
-            print(f"  {comp}: {c['gain']} gains, {c['loss']} losses ({c['extra_per_100']:+.2f} points)")
+            print(f"  {comp}: {c['gain']} gains, {c['loss']} losses ({signed_points(c['extra_per_100'])} points)")
         i, l, z = returns[q]
         print(f"  After pausing an immediate correction: {i} returned at first opportunity, "
               f"{l} later, {z} never")

@@ -1,0 +1,388 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="171.450000mm" height="68.791667mm" viewBox="0 0 486 195" version="1.1" data-palette-id="recovery-timing-01" data-palette-sha256="c8b2e06efe62d91b9e22557688a8a172df0cdfa99974ac62d975f405295cdecc" role="img" aria-labelledby="title desc">
+ <title id="title">Handoff across the pilot sample</title><desc id="desc">Handoff improved the count on 16 cabinet starts, tied on 14 and reduced it on two. Rack had nine increases, 16 ties and seven decreases. The rack interval includes zero.</desc><metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Handoff across the pilot sample</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 195  L 486 195  L 486 0  L 0 0  z " style="fill: #FFFFFF"/>
+  </g>
+  <g id="axes_1">
+   <g id="02-pilot-handoff-cabinet-line-0007">
+    <path d="M 57 54.6  L 290 54.6  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-line-0009">
+    <path d="M 57 30.2  L 290 30.2  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-axis-0012">
+    <path d="M 57 79  L 290 79  " style="fill: none; stroke: #162534; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0013">
+    <path d="M 63.852941 79  L 63.852941 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0014">
+    <path d="M 91.264706 79  L 91.264706 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0015">
+    <path d="M 118.676471 79  L 118.676471 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0016">
+    <path d="M 146.088235 79  L 146.088235 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0017">
+    <path d="M 173.5 79  L 173.5 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0018">
+    <path d="M 200.911765 79  L 200.911765 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0019">
+    <path d="M 228.323529 79  L 228.323529 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0020">
+    <path d="M 255.735294 79  L 255.735294 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0021">
+    <path d="M 283.147059 79  L 283.147059 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-line-0033">
+    <path d="M 317 47  L 317 79  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-line-0034">
+    <path d="M 349.2 47  L 349.2 79  " style="fill: none; stroke-dasharray: 2.52,2.1; stroke-dashoffset: 0; stroke: #4C5E6C; stroke-width: 1.05"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-line-0035">
+    <path d="M 381.4 47  L 381.4 79  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-line-0036">
+    <path d="M 413.6 47  L 413.6 79  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-line-0037">
+    <path d="M 445.8 47  L 445.8 79  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-line-0038">
+    <path d="M 478 47  L 478 79  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-axis-0039">
+    <path d="M 317 79  L 478 79  " style="fill: none; stroke: #162534; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0040">
+    <path d="M 317 79  L 317 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0041">
+    <path d="M 349.2 79  L 349.2 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0042">
+    <path d="M 381.4 79  L 381.4 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0043">
+    <path d="M 413.6 79  L 413.6 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0044">
+    <path d="M 445.8 79  L 445.8 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-tick-0045">
+    <path d="M 478 79  L 478 81.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0053">
+    <path d="M 57 137.6  L 290 137.6  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0055">
+    <path d="M 57 113.2  L 290 113.2  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-axis-0058">
+    <path d="M 57 162  L 290 162  " style="fill: none; stroke: #162534; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0059">
+    <path d="M 63.852941 162  L 63.852941 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0061">
+    <path d="M 91.264706 162  L 91.264706 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0063">
+    <path d="M 118.676471 162  L 118.676471 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0065">
+    <path d="M 146.088235 162  L 146.088235 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0067">
+    <path d="M 173.5 162  L 173.5 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0069">
+    <path d="M 200.911765 162  L 200.911765 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0071">
+    <path d="M 228.323529 162  L 228.323529 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0073">
+    <path d="M 255.735294 162  L 255.735294 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0075">
+    <path d="M 283.147059 162  L 283.147059 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-path-0089">
+    <path d="M 63.852941 156.45  L 63.852941 145.95  L 70.852941 145.95  " style="fill: none; stroke: #4C5E6C; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-path-0091">
+    <path d="M 283.147059 156.45  L 283.147059 145.95  L 276.147059 145.95  " style="fill: none; stroke: #4C5E6C; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0093">
+    <path d="M 317 130  L 317 162  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0094">
+    <path d="M 349.2 130  L 349.2 162  " style="fill: none; stroke-dasharray: 2.52,2.1; stroke-dashoffset: 0; stroke: #4C5E6C; stroke-width: 1.05"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0095">
+    <path d="M 381.4 130  L 381.4 162  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0096">
+    <path d="M 413.6 130  L 413.6 162  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0097">
+    <path d="M 445.8 130  L 445.8 162  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-line-0098">
+    <path d="M 478 130  L 478 162  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-axis-0099">
+    <path d="M 317 162  L 478 162  " style="fill: none; stroke: #162534; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0100">
+    <path d="M 317 162  L 317 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0102">
+    <path d="M 349.2 162  L 349.2 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0104">
+    <path d="M 381.4 162  L 381.4 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0106">
+    <path d="M 413.6 162  L 413.6 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0108">
+    <path d="M 445.8 162  L 445.8 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-tick-0110">
+    <path d="M 478 162  L 478 164.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count--4-0022">
+    <path d="M 114.526471 75.95  L 122.826471 75.95  L 122.826471 79  L 114.526471 79  z " style="fill: #BD4D1B; stroke: #BD4D1B; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count--2-0023">
+    <path d="M 141.938235 75.95  L 150.238235 75.95  L 150.238235 79  L 141.938235 79  z " style="fill: #BD4D1B; stroke: #BD4D1B; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-0-0024">
+    <path d="M 169.35 36.3  L 177.65 36.3  L 177.65 79  L 169.35 79  z " style="fill: #EDEFF0; stroke: #4C5E6C; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-1-0026">
+    <path d="M 183.055882 66.8  L 191.355882 66.8  L 191.355882 79  L 183.055882 79  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-2-0027">
+    <path d="M 196.761765 72.9  L 205.061765 72.9  L 205.061765 79  L 196.761765 79  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-4-0028">
+    <path d="M 224.173529 69.85  L 232.473529 69.85  L 232.473529 79  L 224.173529 79  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-5-0029">
+    <path d="M 237.879412 69.85  L 246.179412 69.85  L 246.179412 79  L 237.879412 79  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-6-0030">
+    <path d="M 251.585294 72.9  L 259.885294 72.9  L 259.885294 79  L 251.585294 79  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-7-0031">
+    <path d="M 265.291176 75.95  L 273.591176 75.95  L 273.591176 79  L 265.291176 79  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-count-8-0032">
+    <path d="M 278.997059 75.95  L 287.297059 75.95  L 287.297059 79  L 278.997059 79  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count--8-0077">
+    <path d="M 59.702941 158.95  L 68.002941 158.95  L 68.002941 162  L 59.702941 162  z " style="fill: #BD4D1B; stroke: #BD4D1B; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count--4-0078">
+    <path d="M 114.526471 158.95  L 122.826471 158.95  L 122.826471 162  L 114.526471 162  z " style="fill: #BD4D1B; stroke: #BD4D1B; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count--2-0079">
+    <path d="M 141.938235 158.95  L 150.238235 158.95  L 150.238235 162  L 141.938235 162  z " style="fill: #BD4D1B; stroke: #BD4D1B; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count--1-0080">
+    <path d="M 155.644118 149.8  L 163.944118 149.8  L 163.944118 162  L 155.644118 162  z " style="fill: #BD4D1B; stroke: #BD4D1B; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count-0-0081">
+    <path d="M 169.35 113.2  L 177.65 113.2  L 177.65 162  L 169.35 162  z " style="fill: #EDEFF0; stroke: #4C5E6C; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count-1-0083">
+    <path d="M 183.055882 155.9  L 191.355882 155.9  L 191.355882 162  L 183.055882 162  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count-2-0084">
+    <path d="M 196.761765 155.9  L 205.061765 155.9  L 205.061765 162  L 196.761765 162  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count-3-0085">
+    <path d="M 210.467647 155.9  L 218.767647 155.9  L 218.767647 162  L 210.467647 162  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count-5-0086">
+    <path d="M 237.879412 158.95  L 246.179412 158.95  L 246.179412 162  L 237.879412 162  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count-7-0087">
+    <path d="M 265.291176 158.95  L 273.591176 158.95  L 273.591176 162  L 265.291176 162  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-rack-count-8-0088">
+    <path d="M 278.997059 158.95  L 287.297059 158.95  L 287.297059 162  L 278.997059 162  z " style="fill: #00567D; stroke: #00567D; stroke-width: 0.82; stroke-linejoin: miter"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-interval-span-0046">
+    <path d="M 381.903125 61  L 459.8875 61  " style="fill: none; stroke: #162534; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-interval-end-0047">
+    <path d="M 381.903125 58.75  L 381.903125 63.25  " style="fill: none; stroke: #162534; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-interval-end-0048">
+    <path d="M 459.8875 58.75  L 459.8875 63.25  " style="fill: none; stroke: #162534; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-interval-span-0112">
+    <path d="M 329.075 144  L 405.801562 144  " style="fill: none; stroke: #162534; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-interval-end-0113">
+    <path d="M 329.075 141.75  L 329.075 146.25  " style="fill: none; stroke: #162534; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-rack-interval-end-0114">
+    <path d="M 405.801562 141.75  L 405.801562 146.25  " style="fill: none; stroke: #162534; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="02-pilot-handoff-cabinet-interval-point-0049">
+    <defs>
+     <path id="m82616073ff" d="M -0 3.464823  L 3.464823 0  L 0 -3.464823  L -3.464823 -0  z " style="stroke: #162534; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m82616073ff" x="419.6375" y="61" style="fill: #162534; stroke: #162534; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="02-pilot-handoff-rack-interval-point-0115">
+    <g>
+     <use xlink:href="#m82616073ff" x="366.809375" y="144" style="fill: #162534; stroke: #162534; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="02-pilot-handoff-content-panel-letter-0001">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="5" y="10.592969" transform="rotate(-0 5 10.592969)">a</text>
+   </g>
+   <g id="02-pilot-handoff-content-panel-label-0002">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="17" y="10.5875" transform="rotate(-0 17 10.5875)">Starts by paired difference</text>
+   </g>
+   <g id="02-pilot-handoff-content-panel-letter-0003">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="312" y="11.520312" transform="rotate(-0 312 11.520312)">b</text>
+   </g>
+   <g id="02-pilot-handoff-content-panel-label-0004">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="324" y="10.5875" transform="rotate(-0 324 10.5875)">Mean change and 95% CI</text>
+   </g>
+   <g id="02-pilot-handoff-cabinet-text-0005">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="5" y="36.29207" transform="rotate(-0 5 36.29207)">Cabinet</text>
+   </g>
+   <g id="02-pilot-handoff-cabinet-text-0006">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="5" y="48.074375" transform="rotate(-0 5 48.074375)">32 starts</text>
+   </g>
+   <g id="02-pilot-handoff-cabinet-text-0008">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="53" y="57.42625" transform="rotate(-0 53 57.42625)">8</text>
+   </g>
+   <g id="02-pilot-handoff-cabinet-text-0010">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="53" y="33.02625" transform="rotate(-0 53 33.02625)">16</text>
+   </g>
+   <g id="02-pilot-handoff-cabinet-text-0011">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="53" y="81.82625" transform="rotate(-0 53 81.82625)">0</text>
+   </g>
+   <g id="02-pilot-handoff-cabinet-text-0025">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="173.5" y="25.628125" transform="rotate(-0 173.5 25.628125)">14 ties</text>
+   </g>
+   <g id="02-pilot-handoff-cabinet-text-0050">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #162534" x="397.5" y="37.197383" transform="rotate(-0 397.5 37.197383)" xml:space="preserve">+21.88  [10.16, 34.38]</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0051">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="5" y="119.242266" transform="rotate(-0 5 119.242266)">Rack</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0052">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="5" y="131.074375" transform="rotate(-0 5 131.074375)">32 starts</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0054">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="53" y="140.42625" transform="rotate(-0 53 140.42625)">8</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0056">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="53" y="116.02625" transform="rotate(-0 53 116.02625)">16</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0057">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="53" y="164.82625" transform="rotate(-0 53 164.82625)">0</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0060">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="63.852941" y="173.92625" transform="rotate(-0 63.852941 173.92625)">−8</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0062">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="91.264706" y="173.92625" transform="rotate(-0 91.264706 173.92625)">−6</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0064">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="118.676471" y="173.963125" transform="rotate(-0 118.676471 173.963125)">−4</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0066">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="146.088235" y="173.975" transform="rotate(-0 146.088235 173.975)">−2</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0068">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="173.5" y="173.92625" transform="rotate(-0 173.5 173.92625)">0</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0070">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="200.911765" y="173.975" transform="rotate(-0 200.911765 173.975)">+2</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0072">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="228.323529" y="173.963125" transform="rotate(-0 228.323529 173.963125)">+4</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0074">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="255.735294" y="173.92625" transform="rotate(-0 255.735294 173.92625)">+6</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0076">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="283.147059" y="173.92625" transform="rotate(-0 283.147059 173.92625)">+8</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0082">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="173.5" y="108.62625" transform="rotate(-0 173.5 108.62625)">16 ties</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0090">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="73.852941" y="148.774375" transform="rotate(-0 73.852941 148.774375)">Rack 39</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0092">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="273.147059" y="148.77625" transform="rotate(-0 273.147059 148.77625)">Rack 105</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0101">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="317" y="173.92625" transform="rotate(-0 317 173.92625)">−10</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0103">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="349.2" y="173.92625" transform="rotate(-0 349.2 173.92625)">0</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0105">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="381.4" y="173.92625" transform="rotate(-0 381.4 173.92625)">+10</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0107">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="413.6" y="173.92625" transform="rotate(-0 413.6 173.92625)">+20</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0109">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="445.8" y="173.924375" transform="rotate(-0 445.8 173.924375)">+30</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0111">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="478" y="173.92625" transform="rotate(-0 478 173.92625)">+40</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0116">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #162534" x="397.5" y="120.197383" transform="rotate(-0 397.5 120.197383)" xml:space="preserve">+5.47  [−6.25, 17.58]</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0117">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #162534" x="173.5" y="189.199375" transform="rotate(-0 173.5 189.199375)">Extra placements after handoff (out of 8)</text>
+   </g>
+   <g id="02-pilot-handoff-rack-text-0118">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #162534" x="397.5" y="189.199375" transform="rotate(-0 397.5 189.199375)">Difference (percentage points)</text>
+   </g>
+  </g>
+ </g>
+</svg>

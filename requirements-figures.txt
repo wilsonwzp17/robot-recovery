@@ -1,3 +1,5 @@
-# Optional resampling and plotting only. The offline recount needs just Python.
+# Optional figures and resampling only. The recount uses the standard library.
 numpy>=1.26.4
 matplotlib>=3.9
+pillow>=10
+lxml>=5.0

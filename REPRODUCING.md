@@ -41,27 +41,32 @@ In the pilot, expect 20 rescues and 25 disruptions. After taking the first corre
 
 ## Rebuild the resampling and figures
 
-The optional rebuild uses NumPy and Matplotlib. In an isolated Python 3.11 environment, run
+The optional rebuild uses NumPy, Matplotlib, Pillow and lxml. In an isolated Python 3.11 environment, run
 
 ```sh
 python3 -m pip install -r requirements-figures.txt
 python3 timing_check.py --resample
 python3 resample.py
 python3 figures.py
-python3 timing_figures.py
 python3 -m unittest discover -s tests
 ```
 
-The timing command reruns the [analysis](timing/analysis.py) and [design](timing/design.py) files fixed before collection. It compares every field with the reference, allowing only small floating-point differences. The pilot resampling script checks the two sample selections and all eight histograms of 10,000 bootstrap draws. The two plotting scripts recreate the 320 dpi previews and vector PDFs. When Matplotlib is available, the test suite also checks plotted values against the tables.
+The timing command reruns the [analysis](timing/analysis.py) and [design](timing/design.py) fixed before collection. It compares every field with the reference, allowing only small floating-point differences. The pilot resampling script checks both sample selections and all eight histograms of 10,000 bootstrap draws.
 
-| Figure | Files | Inputs |
+Run `python3 figures.py` to regenerate all six illustrations. Each has a 600 dpi PNG, an editable SVG and a vector PDF. For the timing figures alone, run `python3 timing_figures.py`. The tests check the coordinates in the saved SVGs against the tables. With the optional plotting packages installed, they also redraw the entire set in a temporary directory.
+
+| Illustration | Files | Sources |
 |---|---|---|
-| 1. Bottle height on the rack task | [PNG](figures/figure-1-rack-bottle-height.png) · [PDF](figures/figure-1-rack-bottle-height.pdf) | [32 trajectories](data/height.csv), [endpoints](data/first.csv), [decision times](data/starts.csv) |
-| 2. Effect of handing back control | [PNG](figures/figure-2-handoff-effect-on-success.png) · [PDF](figures/figure-2-handoff-effect-on-success.pdf) | [64 sampled starts](data/first.csv), [resampling distributions](data/bootstrap.csv) |
-| 3. Five schedules and success rates | [PNG](figures/figure-3-recovery-schedules.png) · [PDF](figures/figure-3-recovery-schedules.pdf) | [Decisions and endpoints](data/timing.csv), [rate intervals](results/timing.json) |
-| 4. Paired effects of timing | [PNG](figures/figure-4-paired-policy-effects.png) · [PDF](figures/figure-4-paired-policy-effects.pdf) | [Paired differences and joint intervals](results/timing.json) |
+| 1. Bottle height on the rack task | [PNG](figures/figure-1-rack-bottle-height.png) · [SVG](figures/figure-1-rack-bottle-height.svg) · [PDF](figures/figure-1-rack-bottle-height.pdf) | [32 traces](data/height.csv), [endpoints](data/first.csv), [decision times](data/starts.csv) |
+| 2. Effect of handing back control | [PNG](figures/figure-2-handoff-effect-on-success.png) · [SVG](figures/figure-2-handoff-effect-on-success.svg) · [PDF](figures/figure-2-handoff-effect-on-success.pdf) | [64 starts](data/first.csv), [bootstrap counts](data/bootstrap.csv) |
+| 3. Recovery schedules and success | [PNG](figures/figure-3-recovery-schedules.png) · [SVG](figures/figure-3-recovery-schedules.svg) · [PDF](figures/figure-3-recovery-schedules.pdf) | [Matched outcomes](data/timing.csv), [rate intervals](results/timing.json) |
+| 4. Paired effects of timing | [PNG](figures/figure-4-paired-policy-effects.png) · [SVG](figures/figure-4-paired-policy-effects.svg) · [PDF](figures/figure-4-paired-policy-effects.pdf) | [Matched outcomes](data/timing.csv), [paired intervals](results/timing.json) |
+| Method. When recovery can intervene | [PNG](figures/method-controller-timing.png) · [SVG](figures/method-controller-timing.svg) · [PDF](figures/method-controller-timing.pdf) | [Controller](STUDY.md#how-the-robot-was-controlled), [schedules](TIMING.md#five-policies), [diagram code](plotting/method.py) |
+| Descriptive check. Gains and losses | [PNG](figures/paired-cabinet-counts.png) · [SVG](figures/paired-cabinet-counts.svg) · [PDF](figures/paired-cabinet-counts.pdf) | [Cabinet outcomes](data/timing.csv), [counting rule](plotting/counts.py) |
 
-The figures were drawn with Matplotlib 3.11.2 and NumPy 1.26.4. Font rendering can vary across environments.
+The plotting scripts always redraw each figure. They preserve an existing PNG when its RGB pixels, size and resolution still match, since compression libraries can encode identical images differently.
+
+The reference figures use Matplotlib 3.11.2, NumPy 1.26.4 and Arial. Liberation Sans is a metric-compatible fallback. For another installed family, set `RR_FIGURE_FONT` and review the spacing. Timing point estimates use decimal half-up rounding. The two handoff intervals in Figure 2 retain two decimal places. The underlying estimates are unchanged.
 
 The pilot uncertainty for F − B and G − F treats the two tasks equally. Each comparison uses four 98.75% Clopper–Pearson intervals, one for each direction of a flip in each task. Subtracting opposite endpoints and averaging the task bounds gives a conservative 95% interval.
 

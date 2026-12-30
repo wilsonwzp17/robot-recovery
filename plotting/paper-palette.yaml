@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "palette_id": "recovery-timing-01",
+  "paper_id": "robot-recovery",
+  "status": "frozen",
+  "description": "Action permission is the treatment. Blue always denotes stopping after one correction, rust always denotes full recovery. Neither color encodes success.",
+  "semantic": {
+    "canvas": "#FFFFFF",
+    "ink": "#162534",
+    "muted": "#4C5E6C",
+    "neutral": "#536373",
+    "stroke": "#D4DDE4",
+    "rule": "#788591",
+    "accent": "#00567D",
+    "secondary": "#BD4D1B",
+    "pause": "#673F8A",
+    "next": "#217455",
+    "success": "#162534",
+    "danger": "#162534",
+    "warning": "#536373"
+  },
+  "chart_roles": {
+    "ours": "#00567D",
+    "strong_baseline": "#BD4D1B",
+    "other_baselines": "#536373",
+    "upper_bound": "#162534",
+    "positive": "#162534",
+    "negative": "#162534",
+    "uncertainty": "#4C5E6C"
+  },
+  "rules": {
+    "freeze_before_final_figures": true,
+    "same_entity_same_color_across_figures": true,
+    "ours_color_constant": true,
+    "baseline_color_constant": true,
+    "status_color_requires_redundant_encoding": true,
+    "maximum_semantic_hues": 5,
+    "card_tints_derive_from_semantic_hues": true,
+    "background_policy": "white"
+  },
+  "policy": {
+    "B": {
+      "name": "Unaided",
+      "role": "neutral",
+      "marker": "s",
+      "ls": "solid",
+      "filled": false
+    },
+    "S": {
+      "name": "Stop",
+      "role": "accent",
+      "marker": "o",
+      "ls": "solid",
+      "filled": true
+    },
+    "P": {
+      "name": "Pause once",
+      "role": "pause",
+      "marker": "D",
+      "ls": "dashdot",
+      "filled": false
+    },
+    "T": {
+      "name": "Next only",
+      "role": "next",
+      "marker": "v",
+      "ls": "dotted",
+      "filled": true
+    },
+    "F": {
+      "name": "Full",
+      "role": "secondary",
+      "marker": "^",
+      "ls": "dashed",
+      "filled": true
+    }
+  },
+  "mapping": {
+    "CB": "S",
+    "CF": "F",
+    "tie": "muted",
+    "diagnostic_skip": "neutral",
+    "forecast": "neutral",
+    "simulator": "ink",
+    "policy_control": "ink",
+    "median": "ink",
+    "figure_roles": "Policy colors follow permitted recovery. Early pilot CB and CF are analogous conditions with fresh futures. A generic skip has no direct timing equivalent. Positive and negative effects use position about zero. Status uses shapes and words."
+  }
+}

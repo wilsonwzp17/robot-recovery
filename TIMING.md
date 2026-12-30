@@ -9,9 +9,15 @@ Two cabinet starts used the same scene layout. On start 481, the controller made
 
 Numbers are the steps at which the native goal was reached. The limit was 300. These were the first examples in a fixed random order where stopping won and lost, respectively. Each comparison used one stream of randomness. Repeating the same start could give a different result.
 
+## The query clock
+
+![The first split controls the next query. The second sets permission for every later query. The four paths give S, P, T and F. A separate diagram shows how the fixed actor, alarm and conditional search select the next commands.](figures/method-controller-timing.png)
+
+**Method.** The robot executes up to five steps of a ten-step plan. A search runs only if the alarm fires and the schedule allows it. The cross-entropy method (CEM) generates five batches of 256 candidate arm motions. A learned dynamics model forecasts future features, and the same critic that raised the alarm scores the plans. Each candidate keeps the original gripper commands. The replacement must reduce mean predicted cost by more than 10⁻⁶ and change at least one arm command in the executable prefix by more than 10⁻⁶. The actor and controller remain fixed throughout evaluation. [PDF](figures/method-controller-timing.pdf) · [SVG](figures/method-controller-timing.svg) · [PNG](figures/method-controller-timing.png)
+
 ## Five policies
 
-The robot plans ten steps, executes five and observes the new state. All assisted policies accept the same first correction when one qualifies. They differ in whether the controller may act again. Permission leaves the usual alarm and planning rules in place. The [pilot methods](STUDY.md#how-the-robot-was-controlled) describe the controller and the simulation.
+All assisted policies accept the same first correction when one qualifies. They differ in whether the controller may act again. Permission leaves the usual alarm and planning rules in place. The [pilot methods](STUDY.md#how-the-robot-was-controlled) describe the controller and the simulation.
 
 | Policy | First correction | Next query | Later queries | Cabinet | Rack |
 |---|---|---|---|---:|---:|
@@ -40,23 +46,29 @@ The primary comparison includes every cabinet start. Of 1,280 starts, 472 receiv
 
 **Stopping did not establish a benefit over the unaided policy.** The favorable first test opened the second test, which gave p = 0.664. The 132 changed outcomes nearly canceled. In 63 runs the single correction mattered enough to turn a failure into a success. In 69 it did the reverse. A conservative interval spans −3.3 to +2.4 points, so the data do not establish equivalence either.
 
-![Paired success differences. On both tasks, stopping after one correction gains more than a one-decision pause. Intervals for the one-decision pause cross zero.](figures/figure-4-paired-policy-effects.png)
+![On cabinet, stopping gained 103 and lost 11 placements against the full controller. Against the unaided policy it gained 63 and lost 69. A single pause recovered 0.16 percentage points. Rack results are descriptive.](figures/figure-4-paired-policy-effects.png)
 
-**Figure 4. Paired effects.** Diamonds show the two main comparisons. Circles show four timing contrasts with simultaneous bounds within task. Only the cabinet comparisons had prespecified tests. [Full-size PNG](figures/figure-4-paired-policy-effects.png) · [Vector PDF](figures/figure-4-paired-policy-effects.pdf)
+**Figure 4. Stopping recovered a loss on the cabinet task.** Points show paired differences in placement rate, first policy minus second. S stops after one correction, P pauses once, T permits only the next query, F allows continuing assistance and B is unaided. Diamonds have pointwise 95% intervals from 10,000 whole-start resamples. Circles have simultaneous 95% bounds within each task. The interaction is (F − P) − (T − S). Only cabinet had prespecified tests, first S versus F and then S versus B. S outperformed F by 7.19 percentage points. Its −0.47-point difference from B established neither superiority nor equivalence. [PDF](figures/figure-4-paired-policy-effects.pdf) · [SVG](figures/figure-4-paired-policy-effects.svg) · [PNG](figures/figure-4-paired-policy-effects.png)
 
 ## Why the pause mattered so little on average
 
-On each start, **S − F = (P − F) + (S − P)**. The first term changes just the next decision. The second removes all later help after the pause. On the cabinet task the two components contributed 2 and 90 net successes. This is an accounting of policies. It does not isolate any particular later movement.
+On each start, **S − F = (P − F) + (S − P)**. The first term changes just the next decision. The second removes all help after that query. On the cabinet task the two components contributed 2 and 90 net successes. This is an accounting of policies. It does not isolate any particular later movement.
 
 The full controller would have corrected again at the very next query on 314 cabinet starts. In a [retrospective check](data/after_pause.csv) of those same starts, P intervened on the first query after the pause in 277 cases, later in 31 and never again in six. This is one reason a five-step pause could have little effect. A longer pause was never tested. The simultaneous interval for the one-query pause includes the 1.5-point practical benchmark, so a smaller but useful benefit remains possible.
 
 Allowing just the next opportunity (T) changed 61 outcomes relative to S, even though the net difference was only three. The interaction asks whether permitting that opportunity matters more when later help remains available.
 
+## Where the two net gains come from
+
+![A two-placement net gain hides 26 changed outcomes after one pause. Comparing stopping to full recovery gives 103 gains and 11 losses.](figures/paired-cabinet-counts.png)
+
+**Descriptive check.** All 1,280 cabinet starts are classified by the three outcomes under full recovery (F), a pause (P) and stopping (S). Filled circles indicate placement. Open circles indicate timeout. The pause changes 14 failures to placements and 12 placements to failures. Stopping instead of pausing gains 102 placements and loses 12. The corresponding net counts, 2 and 90, add to 92. Thirteen starts change twice when read in this order. Each comparison uses the same starts. These counts describe different policies, not the effects of individual commands. [PDF](figures/paired-cabinet-counts.pdf) · [SVG](figures/paired-cabinet-counts.svg) · [PNG](figures/paired-cabinet-counts.png)
+
 ## Two checks on interpretation
 
 **Another task.** The rack result agreed in direction. Stopping after one correction gained 33 placements and lost four against the full controller (+18.13 points). It also finished 15 placements ahead of the unaided policy. The smaller rack sample was a directional check only. The study cannot establish a general improvement over unaided policies.
 
-**Forecasting another alarm.** When the planner selected its first correction, its predicted costs at offsets three through five gave a forecast of the next alarm. On 472 corrected cabinet starts, it forecast 115 alarms. The monitor actually raised 314, and only 96 were forecast. The falling threshold contributed, but 260 of the 314 would still have fired under the earlier threshold on the same recorded histories. The forecast missed most of the repeats. Using forecast groups gave no clear predictive advantage over the overall mean on held-out layouts. These observations do not justify a new stopping rule.
+**Forecasting another alarm.** When the planner selected its first correction, its predicted costs at offsets three through five gave a forecast of the next alarm. On 472 corrected cabinet starts, it forecast 115 alarms. The monitor actually raised 314, and only 96 were forecast. The falling threshold contributed, but 260 of the 314 would still have fired under the earlier threshold on the same recorded histories. The forecast missed most of the repeats. Among cases with a repeat alarm, the forecast groups did not predict the S − F difference more accurately than a single mean in a leave-one-layout-out check across the ten familiar cabinet layouts (root mean squared errors 0.443 and 0.442, respectively). These observations do not justify a new stopping rule.
 
 ## What was fixed in advance
 
@@ -72,7 +84,7 @@ The original analysis also recorded the immediate-eligible subset, defined on th
 
 The controller, critic, dynamics model and MLX policy port were held fixed. Benchmarked placement, including success at step 300, determined the outcome. Nothing was re-fit. The earlier pilot’s reserved test starts stayed unused.
 
-The simulator reused paths when the policies had to agree. This produced 7,200 policy outcomes on 1,440 paired starts from 4,212 stored records. A separate implementation ran all five policies from reset on 72 randomly presampled starts and ten more selected under a fixed coverage rule. All 410 comparisons matched the stored trajectories. The 410 replays covered 202 distinct command paths. A separate check reconstructed all endpoints from the simulator’s goal flags. The case in which an episode ended during the first correction occurred only in synthetic tests.
+The simulator reused paths when the policies had to agree. This produced 7,200 policy outcomes on 1,440 paired starts from 4,212 stored records. A separate implementation ran all five policies from reset on 72 randomly presampled starts and ten more selected under a fixed coverage rule. All 410 comparisons matched the stored trajectories. The 410 replays covered 202 distinct command paths. A separate check reconstructed all endpoints from the simulator’s goal flags. The case in which an episode ended before the next query after the first correction occurred only in synthetic tests.
 
 A reader can repeat the outcome counts and the full numerical analysis using the [checked tables and scripts](REPRODUCING.md). Code and data include both the prespecified policies and a clearly labeled retrospective analysis of the first action after a pause.
 

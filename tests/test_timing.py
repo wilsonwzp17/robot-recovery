@@ -1,5 +1,4 @@
 """Five-policy timing study. No model execution or new study draws."""
-from importlib.util import find_spec
 from unittest.mock import patch
 import unittest
 
@@ -82,33 +81,11 @@ class Timing(unittest.TestCase):
             self.assertEqual(r["layout"], "30")
             self.assertEqual("".join(r["success_"+a] for a in ARMS), vector)
 
-    @unittest.skipUnless(find_spec("matplotlib"), "requires Matplotlib")
-    def test_schedules_and_paired_intervals(self):
-        import timing_figures as fig
-        self.assertEqual(fig.SCHEDULE, dict(B="000", S="100", P="101", T="110", F="111"))
-        with patch.object(fig, "save") as save, fig.plt.rc_context(fig.STYLE):
-            fig.schedule(self.report)
-            fig.effects(self.report)
-        for call in save.call_args_list:
-            self.addCleanup(fig.plt.close, call.args[0])
-        self.assertEqual(len(save.call_args_list), 2)
-        chart, contrasts = [call.args[0] for call in save.call_args_list]
-        for ax, key in zip(chart.axes[1:], ("2", "9")):
-            expected = self.report["contrasts"][key]["all"]["success"]
-            bars = [line for line in ax.lines if line.get_marker() == "|"]
-            self.assertEqual(len(bars), 5)
-            for line, arm in zip(bars, reversed(ARMS)):
-                self.assertEqual(list(line.get_xdata()), [100*v for v in expected[arm]["exact95"]])
-        for ax, key in zip(contrasts.axes, ("2", "9")):
-            data = self.report["contrasts"][key]["all"]
-            bars = [line for line in ax.lines if line.get_marker() == "|"]
-            self.assertEqual(len(bars), 6)
-            for line, (k, _) in zip(bars, fig.COMPARISONS):
-                if k in ("S-F", "S-B"):
-                    interval = data["contrasts"][k]["interval"]
-                else:
-                    interval = data["mechanism"][k]["simultaneous95"]
-                self.assertEqual(list(line.get_xdata()), [100*v for v in interval])
+    def test_consistent_tie_rounding(self):
+        from timing_check import signed_points
+        self.assertEqual(signed_points(100 * 29 / 160), "+18.13")
+        self.assertEqual(signed_points(100 * 25 / 160), "+15.63")
+        self.assertEqual(signed_points(-.46875), "-0.47")
 
 
 if __name__ == "__main__":

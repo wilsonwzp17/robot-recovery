@@ -255,7 +255,7 @@ def main():
               f"{flips['loss']} disruptions")
         print(f"  Take the first correction and stop vs continue on {y['starts']} starts")
         print(f"  {c['CB']} vs {c['CF']} of {y['futures_per_condition']} continuations, "
-              f"{e['difference_points']:+.1f} points (95% interval {lo:+.1f} to {hi:+.1f})")
+              f"{e['difference_points']:+.2f} points (95% interval {lo:+.2f} to {hi:+.2f})")
     for group, a in report["skip_audit"].items():
         print(f"  {group.capitalize()}  |  {a['flips']}/{a['skips']} skips flipped the outcome "
               f"on {a['with_a_flip']}/{a['starts']} starts")

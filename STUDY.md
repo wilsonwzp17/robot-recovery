@@ -22,7 +22,7 @@ These labels describe the pair of runs we observed. On a second random draw for 
 
 ## Could the planner spot a bad correction?
 
-The policy proposes ten movements. The controller can replace them, but only the first five are sent before the next decision. A replacement can score higher over ten steps while scoring no better over the first five.
+The policy proposes ten movements. The planner scores up to ten steps, limited by the remaining horizon. The robot executes up to five steps before the next decision. A replacement can score higher over ten steps while scoring no better over the first five.
 
 The original rule (G) vetoed such replacements and left the controller available next time. It changed **two outcomes**. On rack 22 a success became a failure. On rack 147 a failure became a success, but skipping just the first flagged correction still failed. The net difference from F was zero (conservative 95% interval −3.8 to +3.8 points).
 
@@ -66,23 +66,25 @@ The next sample was chosen using the presence of a first correction, before look
 
 **Does the first correction help?** With the policy finishing alone, CB minus AB was +7.8 points on the cabinet (−3.9 to +20.3) and +5.5 on the rack (−9.4 to +19.5). Both intervals include zero.
 
-**What does later help do?** After the same first correction, returning control increased the observed success rate by 21.9 points on the cabinet (+10.2 to +34.4) and 5.5 on the rack (−6.2 to +17.6). The cabinet difference also appeared after skipping the first correction, at +17.2 points (+5.5 to +28.9). Several contrasts were explored, and the intervals are pointwise.
+**What does later help do?** After the same first correction, returning control increased the observed success rate by 21.88 points on the cabinet (+10.16 to +34.38) and 5.47 on the rack (−6.25 to +17.58). The cabinet difference also appeared after skipping the first correction, at +17.2 points (+5.5 to +28.9). Several contrasts were explored, and the intervals are pointwise.
 
-![Each dot shows the difference in completions over eight paired futures. On the cabinet, stopping helped on 16 starts and hurt on 2. On the rack it helped on 9 and hurt on 7.](figures/figure-2-handoff-effect-on-success.png)
+![Handoff improved the count on 16 cabinet starts, tied on 14 and reduced it on two. Rack had nine increases, 16 ties and seven decreases. The rack interval includes zero.](figures/figure-2-handoff-effect-on-success.png)
 
-**Figure 2. Effect of handing back control.** Positive differences favor handing back control after the first correction. **a** Each dot shows how many more or fewer placements the robot made in eight paired trials. **b** Each diamond shows the average change in success rate across 32 starts. Bars show pointwise 95% intervals from 10,000 bootstrap samples of whole starts. [Full-size PNG](figures/figure-2-handoff-effect-on-success.png) · [Vector PDF](figures/figure-2-handoff-effect-on-success.pdf)
+**Figure 2. Handoff across the pilot sample.** After a shared first correction, each start had eight paired futures with and without further help. Bars count starts by the difference in placements, handoff minus continued help. Ties refer to equal totals. Diamonds show the mean change in success, +21.88 percentage points on cabinet and +5.47 on rack. Whiskers are pointwise 95% percentile intervals from 10,000 resamples of 32 whole starts per task. The pilot was exploratory. [PDF](figures/figure-2-handoff-effect-on-success.pdf) · [SVG](figures/figure-2-handoff-effect-on-success.svg) · [PNG](figures/figure-2-handoff-effect-on-success.png)
 
 The two [rack examples in Figure 1](figures/figure-1-rack-bottle-height.png) were chosen to show the extremes. In a retrospective count, the original runs tied on 27 of the 32 sampled starts in each task. Even within those ties, CB and CF produced different completion counts on 15 cabinet and 13 rack starts. A difference of one out of eight can arise by chance. The point is that restricting the audit to the original 45 disagreements leaves out informative histories.
 
 ## How the robot was controlled
 
+[Controller diagram and timing rules](TIMING.md#the-query-clock)
+
 The [π₀.₅](https://arxiv.org/abs/2504.16054) policy uses the [openpi](https://github.com/Physical-Intelligence/openpi) `pi05_libero` checkpoint. Its weights stayed fixed. The experiments used an MLX port whose actions can differ slightly from the original JAX implementation. The results apply to this version.
 
 The simulator used [LIBERO-Goal](https://arxiv.org/abs/2306.03310) tasks 2 and 9. Each task had ten development layouts. The robot’s joints and the objects’ positions were perturbed before each run. Invalid starts were rejected before the policy acted. The native placement check determined success through step 300, including the last step. Bottle height in the figure illustrates movement. A lift alone does not earn a success.
 
-**Predicting trouble.** Five value networks per task learned from 256 unaided episodes per task. The cost target for a successful episode ending at step $T$ was $1-2(0.993)^{T-t}$ at step $t$. A timeout cost 1. The average cost over the last three frames triggered a search when it exceeded $1/(1+\exp((t-60)/10))$. Higher cost means a worse forecast.
+**Predicting trouble.** Five value networks per task learned from 256 unaided episodes per task. The cost target for a successful episode ending at step $T$ was $1-2(0.993)^{T-t}$ at step $t$. A timeout cost 1. When assistance was permitted, the average cost over the most recent three frames (or fewer at the start) triggered a search when it exceeded $1/(1+\exp((t-60)/10))$. Higher cost means a worse forecast.
 
-**Choosing a correction.** A learned dynamics model predicted future features. At each alarm the cross-entropy method searched five batches of 256 proposed changes to the arm commands. The gripper command stayed fixed. A correction needed to reduce predicted average cost by more than $10^{-6}$ and change the executable part of the command. The policy saw the new observation at the next query.
+**Choosing a correction.** A learned dynamics model predicted future features. At each alarm the cross-entropy method searched five batches of 256 proposed changes to the arm commands. The gripper command stayed fixed. A correction needed to reduce predicted average cost by more than $10^{-6}$ and change the executable arm prefix by more than the same tolerance in at least one coordinate. The policy saw the new observation at the next query.
 
 **Checking the models.** The elapsed-time baseline used the mean fit cost in each 20-step bin. The dynamics baseline repeated the most recent feature vector. Lower errors are better.
 

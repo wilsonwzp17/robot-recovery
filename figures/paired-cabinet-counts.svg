@@ -1,0 +1,382 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="171.450000mm" height="77.963889mm" viewBox="0 0 486 221" version="1.1" data-palette-id="recovery-timing-01" data-palette-sha256="c8b2e06efe62d91b9e22557688a8a172df0cdfa99974ac62d975f405295cdecc" role="img" aria-labelledby="title desc">
+ <title id="title">A small net change can hide gains and losses</title><desc id="desc">A two-placement net gain hides 26 changed outcomes after one pause. Comparing stopping to full recovery gives 103 gains and 11 losses.</desc><metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>A small net change can hide gains and losses</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 221  L 486 221  L 486 0  L 0 0  z " style="fill: #FFFFFF"/>
+  </g>
+  <g id="axes_1">
+   <g id="S8-paired-accounting-content-line-0012">
+    <path d="M 5 74.5  L 198 74.5  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-content-line-0014">
+    <path d="M 5 112.5  L 198 112.5  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-content-line-0016">
+    <path d="M 5 150.5  L 198 150.5  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-line-0049">
+    <path d="M 5 190  L 198 190  " style="fill: none; stroke: #788591; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-line-0055">
+    <path d="M 216 23  L 216 209  " style="fill: none; stroke: #D4DDE4; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-line-0056">
+    <path d="M 300 35  L 300 172  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-line-0057">
+    <path d="M 363.716814 35  L 363.716814 172  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-line-0058">
+    <path d="M 427.433628 35  L 427.433628 172  " style="fill: none; stroke: #D4DDE4; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-axis-0086">
+    <path d="M 300 172  L 444 172  " style="fill: none; stroke: #162534; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-tick-0087">
+    <path d="M 300 172  L 300 174.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-tick-0089">
+    <path d="M 363.716814 172  L 363.716814 174.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-tick-0091">
+    <path d="M 427.433628 172  L 427.433628 174.6  " style="fill: none; stroke: #162534; stroke-width: 0.84; stroke-linecap: round"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-rect-0065">
+    <path d="M 300 48  L 317.840708 48  L 317.840708 54  L 300 54  z " style="fill: #162534"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-rect-0068">
+    <path d="M 300 62  L 315.292035 62  L 315.292035 68  L 300 68  z " style="fill: #FFFFFF; stroke: #162534; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-rect-0073">
+    <path d="M 300 95  L 429.982301 95  L 429.982301 101  L 300 101  z " style="fill: #162534"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-rect-0076">
+    <path d="M 300 109  L 315.292035 109  L 315.292035 115  L 300 115  z " style="fill: #FFFFFF; stroke: #162534; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-rect-0081">
+    <path d="M 300 142  L 431.256637 142  L 431.256637 148  L 300 148  z " style="fill: #162534"/>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-rect-0084">
+    <path d="M 300 156  L 314.017699 156  L 314.017699 162  L 300 162  z " style="fill: #FFFFFF; stroke: #162534; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="S8-paired-accounting-outcomes-111-mark-0017">
+    <defs>
+     <path id="m84458d54fe" d="M 0 2.7  C 0.716048 2.7 1.402866 2.415511 1.909188 1.909188  C 2.415511 1.402866 2.7 0.716048 2.7 0  C 2.7 -0.716048 2.415511 -1.402866 1.909188 -1.909188  C 1.402866 -2.415511 0.716048 -2.7 0 -2.7  C -0.716048 -2.7 -1.402866 -2.415511 -1.909188 -1.909188  C -2.415511 -1.402866 -2.7 -0.716048 -2.7 0  C -2.7 0.716048 -2.415511 1.402866 -1.909188 1.909188  C -1.402866 2.415511 -0.716048 2.7 0 2.7  z " style="stroke: #BD4D1B"/>
+    </defs>
+    <g>
+     <use xlink:href="#m84458d54fe" x="66" y="47" style="fill: #BD4D1B; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-111-mark-0018">
+    <defs>
+     <path id="m2460520915" d="M 0 2.7  C 0.716048 2.7 1.402866 2.415511 1.909188 1.909188  C 2.415511 1.402866 2.7 0.716048 2.7 0  C 2.7 -0.716048 2.415511 -1.402866 1.909188 -1.909188  C 1.402866 -2.415511 0.716048 -2.7 0 -2.7  C -0.716048 -2.7 -1.402866 -2.415511 -1.909188 -1.909188  C -2.415511 -1.402866 -2.7 -0.716048 -2.7 0  C -2.7 0.716048 -2.415511 1.402866 -1.909188 1.909188  C -1.402866 2.415511 -0.716048 2.7 0 2.7  z " style="stroke: #673F8A"/>
+    </defs>
+    <g>
+     <use xlink:href="#m2460520915" x="98" y="47" style="fill: #673F8A; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-111-mark-0019">
+    <defs>
+     <path id="m96f2e4f730" d="M 0 2.7  C 0.716048 2.7 1.402866 2.415511 1.909188 1.909188  C 2.415511 1.402866 2.7 0.716048 2.7 0  C 2.7 -0.716048 2.415511 -1.402866 1.909188 -1.909188  C 1.402866 -2.415511 0.716048 -2.7 0 -2.7  C -0.716048 -2.7 -1.402866 -2.415511 -1.909188 -1.909188  C -2.415511 -1.402866 -2.7 -0.716048 -2.7 0  C -2.7 0.716048 -2.415511 1.402866 -1.909188 1.909188  C -1.402866 2.415511 -0.716048 2.7 0 2.7  z " style="stroke: #00567D"/>
+    </defs>
+    <g>
+     <use xlink:href="#m96f2e4f730" x="130" y="47" style="fill: #00567D; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-000-mark-0021">
+    <defs>
+     <path id="m198c430f8a" d="M 0 2.7  C 0.716048 2.7 1.402866 2.415511 1.909188 1.909188  C 2.415511 1.402866 2.7 0.716048 2.7 0  C 2.7 -0.716048 2.415511 -1.402866 1.909188 -1.909188  C 1.402866 -2.415511 0.716048 -2.7 0 -2.7  C -0.716048 -2.7 -1.402866 -2.415511 -1.909188 -1.909188  C -2.415511 -1.402866 -2.7 -0.716048 -2.7 0  C -2.7 0.716048 -2.415511 1.402866 -1.909188 1.909188  C -1.402866 2.415511 -0.716048 2.7 0 2.7  z " style="stroke: #BD4D1B"/>
+    </defs>
+    <g>
+     <use xlink:href="#m198c430f8a" x="66" y="64" style="fill: #FFFFFF; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-000-mark-0022">
+    <defs>
+     <path id="m3cde9bb5f5" d="M 0 2.7  C 0.716048 2.7 1.402866 2.415511 1.909188 1.909188  C 2.415511 1.402866 2.7 0.716048 2.7 0  C 2.7 -0.716048 2.415511 -1.402866 1.909188 -1.909188  C 1.402866 -2.415511 0.716048 -2.7 0 -2.7  C -0.716048 -2.7 -1.402866 -2.415511 -1.909188 -1.909188  C -2.415511 -1.402866 -2.7 -0.716048 -2.7 0  C -2.7 0.716048 -2.415511 1.402866 -1.909188 1.909188  C -1.402866 2.415511 -0.716048 2.7 0 2.7  z " style="stroke: #673F8A"/>
+    </defs>
+    <g>
+     <use xlink:href="#m3cde9bb5f5" x="98" y="64" style="fill: #FFFFFF; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-000-mark-0023">
+    <defs>
+     <path id="m7cac46bb41" d="M 0 2.7  C 0.716048 2.7 1.402866 2.415511 1.909188 1.909188  C 2.415511 1.402866 2.7 0.716048 2.7 0  C 2.7 -0.716048 2.415511 -1.402866 1.909188 -1.909188  C 1.402866 -2.415511 0.716048 -2.7 0 -2.7  C -0.716048 -2.7 -1.402866 -2.415511 -1.909188 -1.909188  C -2.415511 -1.402866 -2.7 -0.716048 -2.7 0  C -2.7 0.716048 -2.415511 1.402866 -1.909188 1.909188  C -1.402866 2.415511 -0.716048 2.7 0 2.7  z " style="stroke: #00567D"/>
+    </defs>
+    <g>
+     <use xlink:href="#m7cac46bb41" x="130" y="64" style="fill: #FFFFFF; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-001-mark-0025">
+    <g>
+     <use xlink:href="#m198c430f8a" x="66" y="85" style="fill: #FFFFFF; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-001-mark-0026">
+    <g>
+     <use xlink:href="#m3cde9bb5f5" x="98" y="85" style="fill: #FFFFFF; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-001-mark-0027">
+    <g>
+     <use xlink:href="#m96f2e4f730" x="130" y="85" style="fill: #00567D; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-011-mark-0029">
+    <g>
+     <use xlink:href="#m198c430f8a" x="66" y="102" style="fill: #FFFFFF; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-011-mark-0030">
+    <g>
+     <use xlink:href="#m2460520915" x="98" y="102" style="fill: #673F8A; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-011-mark-0031">
+    <g>
+     <use xlink:href="#m96f2e4f730" x="130" y="102" style="fill: #00567D; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-100-mark-0033">
+    <g>
+     <use xlink:href="#m84458d54fe" x="66" y="123" style="fill: #BD4D1B; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-100-mark-0034">
+    <g>
+     <use xlink:href="#m3cde9bb5f5" x="98" y="123" style="fill: #FFFFFF; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-100-mark-0035">
+    <g>
+     <use xlink:href="#m7cac46bb41" x="130" y="123" style="fill: #FFFFFF; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-110-mark-0037">
+    <g>
+     <use xlink:href="#m84458d54fe" x="66" y="140" style="fill: #BD4D1B; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-110-mark-0038">
+    <g>
+     <use xlink:href="#m2460520915" x="98" y="140" style="fill: #673F8A; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-110-mark-0039">
+    <g>
+     <use xlink:href="#m7cac46bb41" x="130" y="140" style="fill: #FFFFFF; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-010-mark-0041">
+    <g>
+     <use xlink:href="#m198c430f8a" x="66" y="161" style="fill: #FFFFFF; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-010-mark-0042">
+    <g>
+     <use xlink:href="#m2460520915" x="98" y="161" style="fill: #673F8A; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-010-mark-0043">
+    <g>
+     <use xlink:href="#m7cac46bb41" x="130" y="161" style="fill: #FFFFFF; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-101-mark-0045">
+    <g>
+     <use xlink:href="#m84458d54fe" x="66" y="178" style="fill: #BD4D1B; stroke: #BD4D1B"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-101-mark-0046">
+    <g>
+     <use xlink:href="#m3cde9bb5f5" x="98" y="178" style="fill: #FFFFFF; stroke: #673F8A"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcomes-101-mark-0047">
+    <g>
+     <use xlink:href="#m96f2e4f730" x="130" y="178" style="fill: #00567D; stroke: #00567D"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-mark-0050">
+    <defs>
+     <path id="m6768f63719" d="M 0 2.45  C 0.649748 2.45 1.272971 2.191853 1.732412 1.732412  C 2.191853 1.272971 2.45 0.649748 2.45 0  C 2.45 -0.649748 2.191853 -1.272971 1.732412 -1.732412  C 1.272971 -2.191853 0.649748 -2.45 0 -2.45  C -0.649748 -2.45 -1.272971 -2.191853 -1.732412 -1.732412  C -2.191853 -1.272971 -2.45 -0.649748 -2.45 0  C -2.45 0.649748 -2.191853 1.272971 -1.732412 1.732412  C -1.272971 2.191853 -0.649748 2.45 0 2.45  z " style="stroke: #162534; stroke-width: 0.95"/>
+    </defs>
+    <g>
+     <use xlink:href="#m6768f63719" x="9" y="205" style="fill: #162534; stroke: #162534; stroke-width: 0.95"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-mark-0052">
+    <defs>
+     <path id="ma46052b13f" d="M 0 2.45  C 0.649748 2.45 1.272971 2.191853 1.732412 1.732412  C 2.191853 1.272971 2.45 0.649748 2.45 0  C 2.45 -0.649748 2.191853 -1.272971 1.732412 -1.732412  C 1.272971 -2.191853 0.649748 -2.45 0 -2.45  C -0.649748 -2.45 -1.272971 -2.191853 -1.732412 -1.732412  C -2.191853 -1.272971 -2.45 -0.649748 -2.45 0  C -2.45 0.649748 -2.191853 1.272971 -1.732412 1.732412  C -1.272971 2.191853 -0.649748 2.45 0 2.45  z " style="stroke: #162534; stroke-width: 0.95"/>
+    </defs>
+    <g>
+     <use xlink:href="#ma46052b13f" x="68" y="205" style="fill: #FFFFFF; stroke: #162534; stroke-width: 0.95"/>
+    </g>
+   </g>
+   <g id="S8-paired-accounting-content-panel-letter-0001">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="5" y="10.592969" transform="rotate(-0 5 10.592969)">a</text>
+   </g>
+   <g id="S8-paired-accounting-content-panel-label-0002">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="17" y="11.578906" transform="rotate(-0 17 11.578906)">Cabinet outcomes</text>
+   </g>
+   <g id="S8-paired-accounting-content-panel-letter-0003">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="236" y="11.520312" transform="rotate(-0 236 11.520312)">b</text>
+   </g>
+   <g id="S8-paired-accounting-content-panel-label-0004">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="248" y="10.526563" transform="rotate(-0 248 10.526563)">Placements gained and lost</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0005">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="5" y="29.81625" transform="rotate(-0 5 29.81625)">Pattern</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0006">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="197" y="29.863125" transform="rotate(-0 197 29.863125)">Starts</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0007">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #BD4D1B" x="66" y="30.04207" transform="rotate(-0 66 30.04207)">F</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0008">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #673F8A" x="98" y="30.04207" transform="rotate(-0 98 30.04207)">P</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0009">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #00567D" x="130" y="30.040078" transform="rotate(-0 130 30.040078)">S</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0010">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="5" y="57.52125" transform="rotate(-0 5 57.52125)">All agree</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0011">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="5" y="96.363125" transform="rotate(-0 5 96.363125)">S wins</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0013">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="5" y="134.31625" transform="rotate(-0 5 134.31625)">F wins</text>
+   </g>
+   <g id="S8-paired-accounting-content-text-0015">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="5" y="172.365" transform="rotate(-0 5 172.365)">P differs</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-111-text-0020">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="50.000898" transform="rotate(-0 196 50.000898)">871</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-000-text-0024">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="67.000898" transform="rotate(-0 196 67.000898)">282</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-001-text-0028">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="88.000898" transform="rotate(-0 196 88.000898)">93</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-011-text-0032">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="105.002891" transform="rotate(-0 196 105.002891)">10</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-100-text-0036">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="126.002891" transform="rotate(-0 196 126.002891)">3</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-110-text-0040">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="143.000898" transform="rotate(-0 196 143.000898)">8</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-010-text-0044">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="164.054688" transform="rotate(-0 196 164.054688)">4</text>
+   </g>
+   <g id="S8-paired-accounting-outcomes-101-text-0048">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="196" y="181.000898" transform="rotate(-0 196 181.000898)">9</text>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-text-0051">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="16" y="207.81625" transform="rotate(-0 16 207.81625)">Placed</text>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-text-0053">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="75" y="207.81625" transform="rotate(-0 75 207.81625)">Timed out</text>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-text-0054">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="197" y="207.376016" transform="rotate(-0 197 207.376016)">1,280</text>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-text-0059">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #4C5E6C" x="236" y="29.863125" transform="rotate(-0 236 29.863125)">Contrast</text>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-text-0060">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="480" y="29.81625" transform="rotate(-0 480 29.81625)">Net</text>
+   </g>
+   <g id="S8-paired-accounting-outcome-key-text-0061">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="372" y="29.07" transform="rotate(-0 372 29.07)">Changed outcomes</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-text-0062">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="236" y="61.04207" transform="rotate(-0 236 61.04207)">P − F</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-text-0063">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="480" y="61.054688" transform="rotate(-0 480 61.054688)">+2</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-text-0064">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="294" y="53.863125" transform="rotate(-0 294 53.863125)">Gain</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-text-0066">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="321.840708" y="53.875" transform="rotate(-0 321.840708 53.875)">14</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-text-0067">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="294" y="67.81625" transform="rotate(-0 294 67.81625)">Loss</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-P-F-text-0069">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="319.292035" y="67.875" transform="rotate(-0 319.292035 67.875)">12</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-text-0070">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="236" y="108.040078" transform="rotate(-0 236 108.040078)">S − P</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-text-0071">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="480" y="108.000898" transform="rotate(-0 480 108.000898)">+90</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-text-0072">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="294" y="100.863125" transform="rotate(-0 294 100.863125)">Gain</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-text-0074">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="433.982301" y="100.82625" transform="rotate(-0 433.982301 100.82625)">102</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-text-0075">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="294" y="114.81625" transform="rotate(-0 294 114.81625)">Loss</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-P-text-0077">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="319.292035" y="114.875" transform="rotate(-0 319.292035 114.875)">12</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0078">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="236" y="155.040078" transform="rotate(-0 236 155.040078)">S − F</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0079">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #162534" x="480" y="155.000898" transform="rotate(-0 480 155.000898)">+92</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0080">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="294" y="147.863125" transform="rotate(-0 294 147.863125)">Gain</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0082">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="435.256637" y="147.824375" transform="rotate(-0 435.256637 147.824375)">103</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0083">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #4C5E6C" x="294" y="161.81625" transform="rotate(-0 294 161.81625)">Loss</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0085">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: start; fill: #162534" x="318.017699" y="161.875" transform="rotate(-0 318.017699 161.875)">11</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0088">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="300" y="183.92625" transform="rotate(-0 300 183.92625)">0</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0090">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="363.716814" y="183.92625" transform="rotate(-0 363.716814 183.92625)">50</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0092">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="427.433628" y="183.92625" transform="rotate(-0 427.433628 183.92625)">100</text>
+   </g>
+   <g id="S8-paired-accounting-contrast-S-F-text-0093">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #4C5E6C" x="358" y="207.07" transform="rotate(-0 358 207.07)">Full (F), pause (P), stop (S) on the same starts</text>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -8,7 +8,8 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 FIGURES = ("figure-1-rack-bottle-height", "figure-2-handoff-effect-on-success",
-           "figure-3-recovery-schedules", "figure-4-paired-policy-effects")
+           "figure-3-recovery-schedules", "figure-4-paired-policy-effects",
+           "method-controller-timing", "paired-cabinet-counts")
 
 
 class LinksAndFigures(unittest.TestCase):
@@ -17,10 +18,15 @@ class LinksAndFigures(unittest.TestCase):
         self.assertEqual(re.findall(r"!\[[^\]]+\]\(([^)]+)\)", text),
                          [f"figures/{stem}.png" for stem in FIGURES[:3]])
         timing = (ROOT / "TIMING.md").read_text(encoding="utf-8")
-        self.assertIn(f"](figures/{FIGURES[3]}.png)", timing)
-        text += timing
+        self.assertEqual(re.findall(r"!\[[^\]]+\]\(([^)]+)\)", timing),
+                         [f"figures/{FIGURES[i]}.png" for i in (4, 3, 5)])
+        guide = (ROOT / "REPRODUCING.md").read_text(encoding="utf-8")
         for stem in FIGURES:
-            self.assertIn(f"](figures/{stem}.pdf)", text)
+            for ext in ("png", "svg", "pdf"):
+                url = f"](figures/{stem}.{ext})"
+                with self.subTest(illustration=stem, extension=ext):
+                    self.assertIn(url, text + timing)
+                    self.assertIn(url, guide)
 
     def test_figure_formats(self):
         for stem in FIGURES:
@@ -31,6 +37,11 @@ class LinksAndFigures(unittest.TestCase):
             self.assertGreater(width, 1600)
             self.assertGreater(height, 540)
             self.assertEqual(png[-8:-4], b"IEND")
+            svg = (ROOT / "figures" / (stem + ".svg")).read_text(encoding="utf-8")
+            self.assertIn("<desc ", svg)
+            self.assertIn("<text ", svg)
+            self.assertNotIn("<image ", svg)
+            self.assertNotIn("<script", svg)
             pdf = (ROOT / "figures" / (stem + ".pdf")).read_bytes()
             self.assertTrue(pdf.startswith(b"%PDF-"))
             self.assertTrue(pdf.rstrip().endswith(b"%%EOF"))

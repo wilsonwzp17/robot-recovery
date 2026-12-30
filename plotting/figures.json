@@ -1,0 +1,32 @@
+{
+  "01": {
+    "name": "rack-trajectories",
+    "title": "The same handoff can help or hurt",
+    "alt": "After the first correction, returning control wins 8–0 on rack 105 and loses 0–8 on rack 39. The latter includes a lift of 20.1 cm that still ends in timeout."
+  },
+  "02": {
+    "name": "pilot-handoff",
+    "title": "Handoff across the pilot sample",
+    "alt": "Handoff improved the count on 16 cabinet starts, tied on 14 and reduced it on two. Rack had nine increases, 16 ties and seven decreases. The rack interval includes zero."
+  },
+  "03": {
+    "name": "recovery-schedules",
+    "title": "Who could intervene, and when",
+    "alt": "Unaided B finished 989 cabinet placements, S stopped after one and finished 983, T allowed the next query only and finished 980, P paused once and finished 893, and full recovery F finished 891."
+  },
+  "04": {
+    "name": "paired-effects",
+    "title": "Stopping recovered a loss on the cabinet task",
+    "alt": "On cabinet, stopping gained 103 and lost 11 placements against the full controller. Against the unaided policy it gained 63 and lost 69. A single pause recovered 0.16 percentage points. Rack results are descriptive."
+  },
+  "M1": {
+    "name": "architecture",
+    "title": "When the controller may intervene again",
+    "alt": "The first split controls the next query. The second sets permission for every later query. The four paths give S, P, T and F. A separate diagram shows how the fixed actor, alarm and conditional search select the next commands."
+  },
+  "S8": {
+    "name": "paired-accounting",
+    "title": "A small net change can hide gains and losses",
+    "alt": "A two-placement net gain hides 26 changed outcomes after one pause. Comparing stopping to full recovery gives 103 gains and 11 losses."
+  }
+}
